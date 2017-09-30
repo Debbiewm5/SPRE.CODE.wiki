@@ -1,8 +1,8 @@
 ## Sample Excel Dataset Starting with Initial Data Worksheet Saved as CSV for a Single Participant 'LILLY' used in the Hippotherapy Measure HEAT.
 
 ```
-###
 HEATstat HEATdyn HEATSP	HEATsoc HEATTOT	tot/Stat FData	Session	FData	Session
+_______________________________________________________________________________
 17	33	10	8	68	4	4	1	4.8462	4
 15	30	9	7	61	4.0667	4.0667	2	4.6429	3
 14	30	11	10	65	4.6429	4.6429	3	4.625	14
@@ -21,4 +21,4 @@ HEATstat HEATdyn HEATSP	HEATsoc HEATTOT	tot/Stat FData	Session	FData	Session
 ```
 NOTE 1: FData and Session in the last 2 columns are ordered together either 'up' or 'down' depending upon the relationship of the first and last data value of the original data - in this case 'HEATstat'. Finally, the last 2 columns, 'FData' and 'Session' are copied and pasted into a new workbook, saved in Documents folder for analysis in SPRE.
 
-NOTE 2: In statistics, the kth order statistic of a statistical sample is equal to its kth-smallest value. Together with rank statistics, order statistics are among the most fundamental tools in non-parametric statistics and inference. Important special cases of the order statistics are the minimum and maximum value of a sample which are used above to order the 'y' value dataset 'FData'.
+NOTE 2: In statistics, the kth order statistic of a statistical sample is equal to its kth-smallest value. Together with rank statistics, order statistics are among the most fundamental tools in non-parametric statistics and inference. Important special cases of the order statistics are the minimum and maximum value of a sample. The relationship of the minimum and maximum order statistics in a column are used above to order the 'y' value dataset 'FData'.
