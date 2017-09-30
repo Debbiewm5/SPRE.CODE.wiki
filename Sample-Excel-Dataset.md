@@ -18,4 +18,6 @@ HEATstat HEATdyn HEATSP	HEATsoc HEATTOT	tot/Stat FData	Session	FData	Session
 16	34	13	11	74	4.625	4.625	14	3.875	9
 
 ```
-NOTE: FData and Session in the last 2 columns are ordered together either 'up' or 'down' depending upon the relationship of the first and last data value of the original data - in this case 'HEATstat'. Finally, the last 2 columns, 'FData' and 'Session' are copied and pasted into a new workbook, saved in Documents folder for analysis in SPRE.
+NOTE 1: FData and Session in the last 2 columns are ordered together either 'up' or 'down' depending upon the relationship of the first and last data value of the original data - in this case 'HEATstat'. Finally, the last 2 columns, 'FData' and 'Session' are copied and pasted into a new workbook, saved in Documents folder for analysis in SPRE.
+
+NOTE 2: In statistics, the kth order statistic of a statistical sample is equal to its kth-smallest value.[1] Together with rank statistics, order statistics are among the most fundamental tools in non-parametric statistics and inference. Important special cases of the order statistics are the minimum and maximum value of a sample which are used above to order the 'y' value dataset 'FData'.
