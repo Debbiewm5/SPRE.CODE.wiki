@@ -1,7 +1,7 @@
 ## Sample Excel Dataset Starting with Initial Data Worksheet Saved as CSV for a Single Participant 'LILLY' used in the Hippotherapy Measure HEAT.
 
 ```
-HEATstat HEATdyn HEATSP	HEATsoc HEATTOT	tot/Stat FData	Session	FData	Session
+**HEATstat HEATdyn HEATSP	HEATsoc HEATTOT	tot/Stat FData	Session	FData	Session**
 17	33	10	8	68	4	4	1	4.8462	4
 15	30	9	7	61	4.0667	4.0667	2	4.6429	3
 14	30	11	10	65	4.6429	4.6429	3	4.625	14
