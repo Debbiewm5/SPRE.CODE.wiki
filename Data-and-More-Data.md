@@ -22,7 +22,7 @@ The data for falls in elders is further transformed by enclosing the ratio in a 
 The data for Obesity studies are taken as a ratio of 'skill that promotes weight loss'/'BMI'. In general, the skill would be 'volition'.  The final data 'FData' are ordered comparing the first to last values of BMI, since that is the area of primary interest. Using this method, changes in BMI affecting obesity can be recorded in weeks rather than in months.
 
 ```
-     volition/BMI or volition/communication or volition/motor_skills
+     volition/BMI or communication/BMI or motor_skills/BMI
 ```
 Data for 5 of the 6 practice areas in OT have been transformed using either the specific examples as above, or more usually the sq.rt [ratio] transform given similar to the one used in Falls in Elders.
 
