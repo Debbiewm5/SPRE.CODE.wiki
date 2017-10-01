@@ -24,6 +24,11 @@ The data for Obesity studies are taken as a ratio of 'skill that promotes weight
 ```
      volition/BMI or communication/BMI or motor_skills/BMI
 ```
+If communication and motor skills are part of the OT program, then an overall score may be obtained by adding volition and 1 other domain, then dividing by BMI. This increases the scale of the data and allows for more detail in the results.
+````
+     volition+Communication/BMI and volition+motor_skills/BMI
+```
+
 Data for 5 of the 6 practice areas in OT have been transformed using either the specific examples as above, or more usually the sq.rt [ratio] transform given similar to the one used in Falls in Elders.
 
 In SPRE, as statistics and data science, each participant is their own control, which means that the efficacy of data no longer depends on having a homogeneous participant pool. In this case, participants with varying comorbidities can be analyzed separately as single-subjects. Total data can be taken and then analyzed for a small group.  All the data is recorded in Excel, and missing data imputed where the whole of the data represents the participant’s actual results. The method used is given below:
